@@ -1,13 +1,19 @@
 # Java University Management System
 
-Clean Java project demonstrating object-oriented programming through a simple university management system.
+Simple Java project developed for Programming I course.
 
 ## Features
 - Student registration
-- Subject registration
-- Student enrollment
-- Listing of students, subjects and enrollments
+- Discipline registration
+- Student enrollment in disciplines
+- Listing students, disciplines and enrollments
 
 ## Technologies
 - Java
-- Object-Oriented Programming
+- IntelliJ IDEA
+- Git & GitHub
+
+## How to run
+1. Clone the repository
+2. Open the project in IntelliJ IDEA
+3. Run the `Main` class
